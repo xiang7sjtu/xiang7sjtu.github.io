@@ -1,0 +1,1215 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "l01",
+      "lesson": 1,
+      "title": "字母与发音",
+      "subtitle": "先读字母表，再按练习页的罗马数字和音轨号跟读。录音从 I.02 开始。",
+      "items": [
+        {
+          "id": "l01-letters",
+          "kind": "pdf",
+          "title": "字母、字母组合与读音",
+          "role": "讲义",
+          "name": "Buchstaben und Laute.pdf",
+          "file": "l01-letters.pdf",
+          "pages": 1,
+          "bytes": 1318565
+        },
+        {
+          "id": "l01-practice",
+          "kind": "pdf",
+          "title": "重音、元音与辅音练习",
+          "role": "练习",
+          "name": "Phonetik Zusatzübungen.pdf",
+          "file": "l01-practice.pdf",
+          "pages": 4,
+          "bytes": 1777605
+        },
+        {
+          "id": "l01-a002",
+          "kind": "audio",
+          "title": "I.02 · 字母表",
+          "role": "听力",
+          "name": "002 Phonetikvorkurs_1_02.mp3",
+          "file": "l01-a002.mp3",
+          "companion": "l01-practice",
+          "page": 1,
+          "duration": 119,
+          "bytes": 954685
+        },
+        {
+          "id": "l01-a003",
+          "kind": "audio",
+          "title": "I.03 · 听填辅音",
+          "role": "听力",
+          "name": "003 Phonetikvorkurs_1_03.mp3",
+          "file": "l01-a003.mp3",
+          "companion": "l01-practice",
+          "page": 1,
+          "duration": 47,
+          "bytes": 374976
+        },
+        {
+          "id": "l01-a004",
+          "kind": "audio",
+          "title": "I.04 · 听填元音",
+          "role": "听力",
+          "name": "004 Phonetikvorkurs_1_04.mp3",
+          "file": "l01-a004.mp3",
+          "companion": "l01-practice",
+          "page": 1,
+          "duration": 43,
+          "bytes": 345301
+        },
+        {
+          "id": "l01-a005",
+          "kind": "audio",
+          "title": "II.01 · 听辨单词",
+          "role": "听力",
+          "name": "005 Phonetikvorkurs _2_01.mp3",
+          "file": "l01-a005.mp3",
+          "companion": "l01-practice",
+          "page": 2,
+          "duration": 22,
+          "bytes": 174356
+        },
+        {
+          "id": "l01-a006",
+          "kind": "audio",
+          "title": "II.02 · 数音节",
+          "role": "听力",
+          "name": "006 Phonetikvorkurs_2_02.mp3",
+          "file": "l01-a006.mp3",
+          "companion": "l01-practice",
+          "page": 2,
+          "duration": 33,
+          "bytes": 265053
+        },
+        {
+          "id": "l01-a007",
+          "kind": "audio",
+          "title": "II.03 · 找重音",
+          "role": "听力",
+          "name": "007 Phonetikvorkurs_2_03.mp3",
+          "file": "l01-a007.mp3",
+          "companion": "l01-practice",
+          "page": 2,
+          "duration": 34,
+          "bytes": 271113
+        },
+        {
+          "id": "l01-a017",
+          "kind": "audio",
+          "title": "V.04 · 断句与停顿",
+          "role": "听力",
+          "name": "017 Phonetikvorkurs_5_04.mp3",
+          "file": "l01-a017.mp3",
+          "companion": "l01-practice",
+          "page": 3,
+          "duration": 64,
+          "bytes": 510395
+        },
+        {
+          "id": "l01-a018",
+          "kind": "audio",
+          "title": "VI.01 · 长短元音辨音",
+          "role": "听力",
+          "name": "018 Phonetikvorkurs_6_01.mp3",
+          "file": "l01-a018.mp3",
+          "companion": "l01-practice",
+          "page": 3,
+          "duration": 44,
+          "bytes": 354287
+        },
+        {
+          "id": "l01-a019",
+          "kind": "audio",
+          "title": "VI.02 · 长短元音选词",
+          "role": "听力",
+          "name": "019 Phonetikvorkurs_6_02.mp3",
+          "file": "l01-a019.mp3",
+          "companion": "l01-practice",
+          "page": 3,
+          "duration": 48,
+          "bytes": 388351
+        },
+        {
+          "id": "l01-a020",
+          "kind": "audio",
+          "title": "VI.03 · 元音跟读",
+          "role": "听力",
+          "name": "020 Phonetikvorkurs_6_03.mp3",
+          "file": "l01-a020.mp3",
+          "companion": "l01-practice",
+          "page": 3,
+          "duration": 74,
+          "bytes": 592106
+        },
+        {
+          "id": "l01-a026",
+          "kind": "audio",
+          "title": "VII.02 · 听词连线",
+          "role": "听力",
+          "name": "026 Phonetikvorkurs _7_02.mp3",
+          "file": "l01-a026.mp3",
+          "companion": "l01-practice",
+          "page": 4,
+          "duration": 31,
+          "bytes": 248752
+        },
+        {
+          "id": "l01-a027",
+          "kind": "audio",
+          "title": "VII.03 · 辨认 ü",
+          "role": "听力",
+          "name": "027 Phonetikvorkurs _7_03.mp3",
+          "file": "l01-a027.mp3",
+          "companion": "l01-practice",
+          "page": 4,
+          "duration": 24,
+          "bytes": 190865
+        },
+        {
+          "id": "l01-a028",
+          "kind": "audio",
+          "title": "VII.04 · 城市名中的 ü",
+          "role": "听力",
+          "name": "028 Phonetikvorkurs_7_04.mp3",
+          "file": "l01-a028.mp3",
+          "companion": "l01-practice",
+          "page": 4,
+          "duration": 26,
+          "bytes": 205702
+        },
+        {
+          "id": "l01-a029",
+          "kind": "audio",
+          "title": "VII.05 · 听辨姓氏",
+          "role": "听力",
+          "name": "029 Phonetikvorkurs_7_05.mp3",
+          "file": "l01-a029.mp3",
+          "companion": "l01-practice",
+          "page": 4,
+          "duration": 36,
+          "bytes": 291802
+        },
+        {
+          "id": "l01-a030",
+          "kind": "audio",
+          "title": "VII.06 · 姓氏跟读",
+          "role": "听力",
+          "name": "030 Phonetikvorkurs_7_06.mp3",
+          "file": "l01-a030.mp3",
+          "companion": "l01-practice",
+          "page": 4,
+          "duration": 22,
+          "bytes": 174356
+        },
+        {
+          "id": "l01-a031",
+          "kind": "audio",
+          "title": "VIII.01 · 辅音 r 与 l",
+          "role": "听力",
+          "name": "031 Phonetikvorkurs_8_01.mp3",
+          "file": "l01-a031.mp3",
+          "companion": "l01-practice",
+          "page": 4,
+          "duration": 43,
+          "bytes": 340912
+        },
+        {
+          "id": "l01-answers",
+          "kind": "pdf",
+          "title": "语音练习参考答案",
+          "role": "答案",
+          "name": "Phonetik Zusatzübungen Lösungen.pdf",
+          "file": "l01-answers.pdf",
+          "pages": 2,
+          "bytes": 717323
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "lesson": 2,
+      "title": "问候与自我介绍",
+      "subtitle": "听两段对话，练习介绍自己和朋友，再跟读问候节奏。",
+      "items": [
+        {
+          "id": "l02-practice",
+          "kind": "pdf",
+          "title": "自我介绍与日常问候",
+          "role": "练习",
+          "name": "L2 Zusatzübungen.pdf",
+          "file": "l02-practice.pdf",
+          "pages": 5,
+          "bytes": 4166546
+        },
+        {
+          "id": "l02-lesson02",
+          "kind": "audio",
+          "title": "自我介绍 · Lesson 02",
+          "role": "听力",
+          "name": "02 Lesson 02.mp3",
+          "file": "l02-lesson02.mp3",
+          "companion": "l02-practice",
+          "page": 1,
+          "duration": 40,
+          "bytes": 1125545
+        },
+        {
+          "id": "l02-lesson04",
+          "kind": "audio",
+          "title": "初次见面 · Lesson 04",
+          "role": "听力",
+          "name": "04 Lesson 04.mp3",
+          "file": "l02-lesson04.mp3",
+          "companion": "l02-practice",
+          "page": 2,
+          "duration": 45,
+          "bytes": 1270368
+        },
+        {
+          "id": "l02-rap",
+          "kind": "audio",
+          "title": "问候 Rap · Tag, wie geht’s?",
+          "role": "听力",
+          "name": "01 Der 'Tag, wie geht's'-Rap.wma",
+          "file": "l02-rap.mp3",
+          "companion": "l02-practice",
+          "page": 5,
+          "duration": 196,
+          "bytes": 3137298
+        },
+        {
+          "id": "l02-answers",
+          "kind": "pdf",
+          "title": "第 2 天练习答案",
+          "role": "答案",
+          "name": "L2 Tag 2 Lösungen.pdf",
+          "file": "l02-answers.pdf",
+          "pages": 2,
+          "bytes": 645369
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "lesson": 4,
+      "title": "购物与价格",
+      "subtitle": "记录听到的品名、数量和价格，留意欧元和欧分。",
+      "items": [
+        {
+          "id": "l04-a1-17",
+          "kind": "audio",
+          "title": "A1-17 · 超市特价广播",
+          "role": "听力",
+          "name": "A1-17.mp3",
+          "file": "l04-a1-17.mp3",
+          "companion": "l04-text",
+          "page": 1,
+          "duration": 73,
+          "bytes": 1740280
+        },
+        {
+          "id": "l04-a1-18",
+          "kind": "audio",
+          "title": "A1-18 · 牛奶和苹果汁多少钱",
+          "role": "听力",
+          "name": "A1-18.mp3",
+          "file": "l04-a1-18.mp3",
+          "companion": "l04-text",
+          "page": 1,
+          "duration": 20,
+          "bytes": 475760
+        },
+        {
+          "id": "l04-a1-19",
+          "kind": "audio",
+          "title": "A1-19 · 称火腿",
+          "role": "听力",
+          "name": "A1-19.mp3",
+          "file": "l04-a1-19.mp3",
+          "companion": "l04-text",
+          "page": 2,
+          "duration": 13,
+          "bytes": 315504
+        },
+        {
+          "id": "l04-a1-20",
+          "kind": "audio",
+          "title": "A1-20 · 意面在哪儿",
+          "role": "听力",
+          "name": "A1-20.mp3",
+          "file": "l04-a1-20.mp3",
+          "companion": "l04-text",
+          "page": 2,
+          "duration": 9,
+          "bytes": 220352
+        },
+        {
+          "id": "l04-a1-21",
+          "kind": "audio",
+          "title": "A1-21 · 买一公斤梨",
+          "role": "听力",
+          "name": "A1-21.mp3",
+          "file": "l04-a1-21.mp3",
+          "companion": "l04-text",
+          "page": 2,
+          "duration": 12,
+          "bytes": 283578
+        },
+        {
+          "id": "l04-a1-22",
+          "kind": "audio",
+          "title": "A1-22 · 香蕉的单价",
+          "role": "听力",
+          "name": "A1-22.mp3",
+          "file": "l04-a1-22.mp3",
+          "companion": "l04-text",
+          "page": 2,
+          "duration": 10,
+          "bytes": 232246
+        },
+        {
+          "id": "l04-a1-23",
+          "kind": "audio",
+          "title": "A1-23 · 苹果结账",
+          "role": "听力",
+          "name": "A1-23.mp3",
+          "file": "l04-a1-23.mp3",
+          "companion": "l04-text",
+          "page": 2,
+          "duration": 11,
+          "bytes": 262920
+        },
+        {
+          "id": "l04-a1-24",
+          "kind": "audio",
+          "title": "A1-24 · 听辨购物常用句",
+          "role": "听力",
+          "name": "A1-24.mp3",
+          "file": "l04-a1-24.mp3",
+          "companion": "l04-text",
+          "page": 2,
+          "duration": 52,
+          "bytes": 1244488
+        },
+        {
+          "id": "l04-a1-25",
+          "kind": "audio",
+          "title": "A1-25 · 询问商品信息",
+          "role": "听力",
+          "name": "A1-25.mp3",
+          "file": "l04-a1-25.mp3",
+          "companion": "l04-text",
+          "page": 2,
+          "duration": 43,
+          "bytes": 1027892
+        },
+        {
+          "id": "l04-text",
+          "kind": "pdf",
+          "title": "购物听力原文",
+          "role": "听力原文",
+          "name": "L4 Zusatzübungen Hörtexte.pdf",
+          "file": "l04-text.pdf",
+          "pages": 2,
+          "bytes": 1624337
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "lesson": 9,
+      "title": "日期、月份与大学专业",
+      "subtitle": "练习听写日期，再用专业词汇表介绍自己的专业。",
+      "items": [
+        {
+          "id": "l09-words",
+          "kind": "pdf",
+          "title": "大学学科与专业名称",
+          "role": "词汇",
+          "name": "L9 Wortschatz Studienfächer.pdf",
+          "file": "l09-words.pdf",
+          "pages": 1,
+          "bytes": 119733
+        },
+        {
+          "id": "l09-date1",
+          "kind": "audio",
+          "title": "听写日期与月份 1",
+          "role": "听力",
+          "name": "HV Datum u. Monate 1.mp3",
+          "file": "l09-date1.mp3",
+          "companion": "l09-answers",
+          "page": 1,
+          "duration": 92,
+          "bytes": 2586210
+        },
+        {
+          "id": "l09-date2",
+          "kind": "audio",
+          "title": "听写日期与月份 2",
+          "role": "听力",
+          "name": "HV Datum u. Monate 2.mp3",
+          "file": "l09-date2.mp3",
+          "companion": "l09-answers",
+          "page": 1,
+          "duration": 60,
+          "bytes": 1668267
+        },
+        {
+          "id": "l09-answers",
+          "kind": "pdf",
+          "title": "日期与月份参考答案",
+          "role": "答案",
+          "name": "HV Datum u. Monate Lösung.pdf",
+          "file": "l09-answers.pdf",
+          "pages": 1,
+          "bytes": 235603
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "lesson": 10,
+      "title": "买衣服",
+      "subtitle": "分角色跟读购物对话，听清颜色、尺码和价格。",
+      "items": [
+        {
+          "id": "l10-clothing-a",
+          "kind": "audio",
+          "title": "买衣服 · 对话 A",
+          "role": "听力",
+          "name": "HV Einkaufen Kleidung a.mp3",
+          "file": "l10-clothing-a.mp3",
+          "companion": "l10-answers",
+          "page": 2,
+          "duration": 51,
+          "bytes": 1418118
+        },
+        {
+          "id": "l10-clothing-b",
+          "kind": "audio",
+          "title": "买衣服 · 对话 B",
+          "role": "听力",
+          "name": "HV Einkaufen Kleidung b.mp3",
+          "file": "l10-clothing-b.mp3",
+          "companion": "l10-answers",
+          "page": 2,
+          "duration": 50,
+          "bytes": 1392506
+        },
+        {
+          "id": "l10-shop",
+          "kind": "audio",
+          "title": "服装店购物对话",
+          "role": "听力",
+          "name": "HV Kleiderkauf.mp3",
+          "file": "l10-shop.mp3",
+          "companion": "l10-answers",
+          "page": 1,
+          "duration": 106,
+          "bytes": 845765
+        },
+        {
+          "id": "l10-answers",
+          "kind": "pdf",
+          "title": "购衣对话与形容词练习答案",
+          "role": "答案",
+          "name": "L10 Zusatzübungen Lösungen.pdf",
+          "file": "l10-answers.pdf",
+          "pages": 3,
+          "bytes": 605252
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "lesson": 11,
+      "title": "形容词与比较",
+      "subtitle": "从反义词到比较级、最高级，用实物和数据练习比较。",
+      "items": [
+        {
+          "id": "l11-practice",
+          "kind": "pdf",
+          "title": "描述人物、比较事物与口语练习",
+          "role": "练习",
+          "name": "L11 Zusatzübungen.pdf",
+          "file": "l11-practice.pdf",
+          "pages": 7,
+          "bytes": 2757660
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "lesson": 12,
+      "title": "家具、租房与居室",
+      "subtitle": "边看居室视频边认家具。原文中的 A1-61 没有随附录音。",
+      "items": [
+        {
+          "id": "l12-practice",
+          "kind": "pdf",
+          "title": "家具、租房广告和居室视频练习",
+          "role": "练习",
+          "name": "L12 Zusatzübungen.pdf",
+          "file": "l12-practice.pdf",
+          "pages": 6,
+          "bytes": 997597
+        },
+        {
+          "id": "l12-words",
+          "kind": "pdf",
+          "title": "房间、家具与租房常用句",
+          "role": "词汇",
+          "name": "L12 Wortschatz u. Redemittel.pdf",
+          "file": "l12-words.pdf",
+          "pages": 1,
+          "bytes": 244243
+        },
+        {
+          "id": "l12-a1-60",
+          "kind": "audio",
+          "title": "A1-60 · 选购沙发",
+          "role": "听力",
+          "name": "A1-60.mp3",
+          "file": "l12-a1-60.mp3",
+          "companion": "l12-text",
+          "page": 1,
+          "duration": 105,
+          "bytes": 2508382
+        },
+        {
+          "id": "l12-a1-62",
+          "kind": "audio",
+          "title": "A1-62 · 询问房源",
+          "role": "听力",
+          "name": "A1-62.mp3",
+          "file": "l12-a1-62.mp3",
+          "companion": "l12-text",
+          "page": 2,
+          "duration": 77,
+          "bytes": 1844196
+        },
+        {
+          "id": "l12-a1-63",
+          "kind": "audio",
+          "title": "A1-63 · 入住新房",
+          "role": "听力",
+          "name": "A1-63.mp3",
+          "file": "l12-a1-63.mp3",
+          "companion": "l12-text",
+          "page": 2,
+          "duration": 77,
+          "bytes": 1851082
+        },
+        {
+          "id": "l12-flat",
+          "kind": "audio",
+          "title": "寻找住房 · 对话",
+          "role": "听力",
+          "name": "HV Auf Wohnungssuche.mp3",
+          "file": "l12-flat.mp3",
+          "companion": "l12-text",
+          "page": 3,
+          "duration": 182,
+          "bytes": 5084048
+        },
+        {
+          "id": "l12-flat-qa",
+          "kind": "audio",
+          "title": "寻找住房 · 问答",
+          "role": "听力",
+          "name": "HV Fragen u. Antworten.mp3",
+          "file": "l12-flat-qa.mp3",
+          "companion": "l12-text",
+          "page": 4,
+          "duration": 126,
+          "bytes": 3526105
+        },
+        {
+          "id": "l12-text",
+          "kind": "pdf",
+          "title": "买家具与找房听力原文",
+          "role": "听力原文",
+          "name": "L12 Zusatzübungen Hörtexte.pdf",
+          "file": "l12-text.pdf",
+          "pages": 4,
+          "bytes": 3156014
+        },
+        {
+          "id": "l12-anna",
+          "kind": "video",
+          "title": "Anna 和 Jannis 的家",
+          "role": "视频",
+          "name": "Video Die Wohnung von Anna und Jannis.mp4",
+          "file": "l12-anna.mp4",
+          "companion": "l12-practice",
+          "page": 6,
+          "duration": 85,
+          "bytes": 9492562
+        },
+        {
+          "id": "l12-wohnung",
+          "kind": "video",
+          "title": "我们的公寓",
+          "role": "视频",
+          "name": "Video Unsere Wohnung.mp4",
+          "file": "l12-wohnung.mp4",
+          "companion": "l12-practice",
+          "page": 6,
+          "duration": 92,
+          "bytes": 9675142
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "lesson": 13,
+      "title": "假期与旅行",
+      "subtitle": "先听度假计划与酒店对话，再做假期主题小测。",
+      "items": [
+        {
+          "id": "l13-practice",
+          "kind": "pdf",
+          "title": "假期计划、介词与看图表达",
+          "role": "练习",
+          "name": "L13 Zusatzübungen.pdf",
+          "file": "l13-practice.pdf",
+          "pages": 8,
+          "bytes": 2288788
+        },
+        {
+          "id": "l13-a2-36",
+          "kind": "audio",
+          "title": "A2-36 · 你喜欢怎样度假",
+          "role": "听力",
+          "name": "A2-36.mp3",
+          "file": "l13-a2-36.mp3",
+          "companion": "l13-text",
+          "page": 1,
+          "duration": 56,
+          "bytes": 1342144
+        },
+        {
+          "id": "l13-a2-37",
+          "kind": "audio",
+          "title": "A2-37 · 酒店实习第一天",
+          "role": "听力",
+          "name": "A2-37.mp3",
+          "file": "l13-a2-37.mp3",
+          "companion": "l13-text",
+          "page": 1,
+          "duration": 187,
+          "bytes": 4480908
+        },
+        {
+          "id": "l13-text",
+          "kind": "pdf",
+          "title": "度假与酒店听力原文",
+          "role": "听力原文",
+          "name": "HV Im Urlaub Hörtexte.pdf",
+          "file": "l13-text.pdf",
+          "pages": 2,
+          "bytes": 2664026
+        },
+        {
+          "id": "l13-test-audio",
+          "kind": "audio",
+          "title": "假期小测 · 听力",
+          "role": "听力",
+          "name": "25 THA1_26.mp3",
+          "file": "l13-test-audio.mp3",
+          "companion": "l13-test-text",
+          "page": 1,
+          "duration": 367,
+          "bytes": 5866518
+        },
+        {
+          "id": "l13-test-text",
+          "kind": "pdf",
+          "title": "假期小测听力原文",
+          "role": "听力原文",
+          "name": "Test Urlaub Hörtexte.pdf",
+          "file": "l13-test-text.pdf",
+          "pages": 2,
+          "bytes": 573521
+        },
+        {
+          "id": "l13-answers",
+          "kind": "pdf",
+          "title": "假期小测参考答案",
+          "role": "答案",
+          "name": "Test Urlaub Lösungen.pdf",
+          "file": "l13-answers.pdf",
+          "pages": 1,
+          "bytes": 329482
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "lesson": 15,
+      "title": "问路与乘火车",
+      "subtitle": "跟着车站广播记下站台、车次、出发时间和晚点信息。",
+      "items": [
+        {
+          "id": "l15-practice",
+          "kind": "pdf",
+          "title": "问路、指路与出行对话",
+          "role": "练习",
+          "name": "L15 Zusatzübungen.pdf",
+          "file": "l15-practice.pdf",
+          "pages": 8,
+          "bytes": 5333397
+        },
+        {
+          "id": "l15-a1-26",
+          "kind": "audio",
+          "title": "A1-26 · 列车进站",
+          "role": "听力",
+          "name": "A1-26.mp3",
+          "file": "l15-a1-26.mp3",
+          "companion": "l15-text",
+          "page": 1,
+          "duration": 40,
+          "bytes": 954024
+        },
+        {
+          "id": "l15-a1-27",
+          "kind": "audio",
+          "title": "A1-27 · 餐车服务",
+          "role": "听力",
+          "name": "A1-27.mp3",
+          "file": "l15-a1-27.mp3",
+          "companion": "l15-text",
+          "page": 1,
+          "duration": 21,
+          "bytes": 497044
+        },
+        {
+          "id": "l15-a1-28",
+          "kind": "audio",
+          "title": "A1-28 · 列车晚点",
+          "role": "听力",
+          "name": "A1-28.mp3",
+          "file": "l15-a1-28.mp3",
+          "companion": "l15-text",
+          "page": 1,
+          "duration": 16,
+          "bytes": 384990
+        },
+        {
+          "id": "l15-a1-29",
+          "kind": "audio",
+          "title": "A1-29 · 车站促销",
+          "role": "听力",
+          "name": "A1-29.mp3",
+          "file": "l15-a1-29.mp3",
+          "companion": "l15-text",
+          "page": 1,
+          "duration": 18,
+          "bytes": 437574
+        },
+        {
+          "id": "l15-a1-30",
+          "kind": "audio",
+          "title": "A1-30 · 车站寻人广播",
+          "role": "听力",
+          "name": "A1-30.mp3",
+          "file": "l15-a1-30.mp3",
+          "companion": "l15-text",
+          "page": 1,
+          "duration": 19,
+          "bytes": 461988
+        },
+        {
+          "id": "l15-a1-31",
+          "kind": "audio",
+          "title": "A1-31 · 乘车去科隆",
+          "role": "听力",
+          "name": "A1-31.mp3",
+          "file": "l15-a1-31.mp3",
+          "companion": "l15-text",
+          "page": 1,
+          "duration": 23,
+          "bytes": 559018
+        },
+        {
+          "id": "l15-a1-32",
+          "kind": "audio",
+          "title": "A1-32 · 周末出行",
+          "role": "听力",
+          "name": "A1-32.mp3",
+          "file": "l15-a1-32.mp3",
+          "companion": "l15-text",
+          "page": 1,
+          "duration": 12,
+          "bytes": 281074
+        },
+        {
+          "id": "l15-a1-33",
+          "kind": "audio",
+          "title": "A1-33 · 送我去车站",
+          "role": "听力",
+          "name": "A1-33.mp3",
+          "file": "l15-a1-33.mp3",
+          "companion": "l15-text",
+          "page": 1,
+          "duration": 11,
+          "bytes": 273562
+        },
+        {
+          "id": "l15-a1-34",
+          "kind": "audio",
+          "title": "A1-34 · 听懂延误通知",
+          "role": "听力",
+          "name": "A1-34.mp3",
+          "file": "l15-a1-34.mp3",
+          "companion": "l15-text",
+          "page": 1,
+          "duration": 15,
+          "bytes": 363706
+        },
+        {
+          "id": "l15-a1-35",
+          "kind": "audio",
+          "title": "A1-35 · 确定会合地点",
+          "role": "听力",
+          "name": "A1-35.mp3",
+          "file": "l15-a1-35.mp3",
+          "companion": "l15-text",
+          "page": 1,
+          "duration": 15,
+          "bytes": 361828
+        },
+        {
+          "id": "l15-text",
+          "kind": "pdf",
+          "title": "车站广播与旅行听力原文",
+          "role": "听力原文",
+          "name": "L15 HV Reisen mit dem Zug Hörtexte.pdf",
+          "file": "l15-text.pdf",
+          "pages": 1,
+          "bytes": 1909623
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "lesson": 16,
+      "title": "运动与健康",
+      "subtitle": "先听不同的生活习惯，记下周末时间表，再练习表达运动偏好。",
+      "items": [
+        {
+          "id": "l16-practice",
+          "kind": "pdf",
+          "title": "体育项目、健康生活与写作",
+          "role": "练习",
+          "name": "L16 Zusatzübungen.pdf",
+          "file": "l16-practice.pdf",
+          "pages": 8,
+          "bytes": 8341755
+        },
+        {
+          "id": "l16-a2-57",
+          "kind": "audio",
+          "title": "A2-57 · 周末放松",
+          "role": "听力",
+          "name": "A2-57.mp3",
+          "file": "l16-a2-57.mp3",
+          "companion": "l16-text",
+          "page": 1,
+          "duration": 42,
+          "bytes": 1004730
+        },
+        {
+          "id": "l16-a2-58",
+          "kind": "audio",
+          "title": "A2-58 · 饮食习惯",
+          "role": "听力",
+          "name": "A2-58.mp3",
+          "file": "l16-a2-58.mp3",
+          "companion": "l16-text",
+          "page": 1,
+          "duration": 26,
+          "bytes": 632260
+        },
+        {
+          "id": "l16-a2-59",
+          "kind": "audio",
+          "title": "A2-59 · 坚持锻炼",
+          "role": "听力",
+          "name": "A2-59.mp3",
+          "file": "l16-a2-59.mp3",
+          "companion": "l16-text",
+          "page": 1,
+          "duration": 26,
+          "bytes": 619740
+        },
+        {
+          "id": "l16-a2-60",
+          "kind": "audio",
+          "title": "A2-60 · 遛狗与骑车",
+          "role": "听力",
+          "name": "A2-60.mp3",
+          "file": "l16-a2-60.mp3",
+          "companion": "l16-text",
+          "page": 1,
+          "duration": 30,
+          "bytes": 713014
+        },
+        {
+          "id": "l16-a2-65",
+          "kind": "audio",
+          "title": "A2-65 · 周末约会",
+          "role": "听力",
+          "name": "A2-65.mp3",
+          "file": "l16-a2-65.mp3",
+          "companion": "l16-text",
+          "page": 1,
+          "duration": 104,
+          "bytes": 2500244
+        },
+        {
+          "id": "l16-a2-66",
+          "kind": "audio",
+          "title": "A2-66 · 核对周末安排",
+          "role": "听力",
+          "name": "A2-66.mp3",
+          "file": "l16-a2-66.mp3",
+          "companion": "l16-text",
+          "page": 1,
+          "duration": 80,
+          "bytes": 1911804
+        },
+        {
+          "id": "l16-a2-67",
+          "kind": "audio",
+          "title": "A2-67 · 健康生活建议",
+          "role": "听力",
+          "name": "A2-67.mp3",
+          "file": "l16-a2-67.mp3",
+          "companion": "l16-text",
+          "page": 1,
+          "duration": 82,
+          "bytes": 1978160
+        },
+        {
+          "id": "l16-sport",
+          "kind": "audio",
+          "title": "运动迷 · 对话",
+          "role": "听力",
+          "name": "HV Ein Sport-Fan.mp3",
+          "file": "l16-sport.mp3",
+          "companion": "l16-text",
+          "page": 2,
+          "duration": 153,
+          "bytes": 4276507
+        },
+        {
+          "id": "l16-sport-qa",
+          "kind": "audio",
+          "title": "运动迷 · 问答",
+          "role": "听力",
+          "name": "HV Ein Sport-Fan Fragen u. Antworten.mp3",
+          "file": "l16-sport-qa.mp3",
+          "companion": "l16-text",
+          "page": 3,
+          "duration": 107,
+          "bytes": 3011136
+        },
+        {
+          "id": "l16-text",
+          "kind": "pdf",
+          "title": "健康生活与运动迷听力原文",
+          "role": "听力原文",
+          "name": "L16 Zusatzübungen Hörtexte.pdf",
+          "file": "l16-text.pdf",
+          "pages": 3,
+          "bytes": 5371351
+        }
+      ]
+    },
+    {
+      "id": "l17",
+      "lesson": 17,
+      "title": "家务、友谊与家庭",
+      "subtitle": "听老同学的对话，判断陈述对错，再阅读家庭话题访谈。",
+      "items": [
+        {
+          "id": "l17-practice",
+          "kind": "pdf",
+          "title": "家务、关系与访谈练习",
+          "role": "练习",
+          "name": "L17 Zusatzübungen.pdf",
+          "file": "l17-practice.pdf",
+          "pages": 4,
+          "bytes": 3699399
+        },
+        {
+          "id": "l17-friends",
+          "kind": "audio",
+          "title": "老同学 · 对话",
+          "role": "听力",
+          "name": "HV Alte Schulfreunde.mp3",
+          "file": "l17-friends.mp3",
+          "companion": "l17-text",
+          "page": 2,
+          "duration": 151,
+          "bytes": 4237785
+        },
+        {
+          "id": "l17-friends-statements",
+          "kind": "audio",
+          "title": "老同学 · 判断句",
+          "role": "听力",
+          "name": "HV Alte Schulfreunde Sätze.mp3",
+          "file": "l17-friends-statements.mp3",
+          "companion": "l17-text",
+          "page": 3,
+          "duration": 93,
+          "bytes": 2594997
+        },
+        {
+          "id": "l17-text",
+          "kind": "pdf",
+          "title": "访谈与老同学听力原文",
+          "role": "听力原文",
+          "name": "L17 Zusatzübungen Hörtexte.pdf",
+          "file": "l17-text.pdf",
+          "pages": 3,
+          "bytes": 1319622
+        }
+      ]
+    },
+    {
+      "id": "l18",
+      "lesson": 18,
+      "title": "不定式与家庭话题",
+      "subtitle": "练习 zu、um … zu 和 damit。Britta 访谈题没有随附录音。",
+      "items": [
+        {
+          "id": "l18-practice",
+          "kind": "pdf",
+          "title": "不定式、目的从句、访谈与讨论",
+          "role": "练习",
+          "name": "L18 Zusatzübungen.pdf",
+          "file": "l18-practice.pdf",
+          "pages": 6,
+          "bytes": 4413491
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "lesson": 0,
+      "title": "书信与邮件写作",
+      "subtitle": "先按题目写一封邮件，再用参考表达和示例逐段检查。",
+      "items": [
+        {
+          "id": "writing-phrases",
+          "kind": "pdf",
+          "title": "私人邮件的称呼、开头与结尾",
+          "role": "讲义",
+          "name": "Schreiben Deutsch 1 Redemittel.pdf",
+          "file": "writing-phrases.pdf",
+          "pages": 1,
+          "bytes": 179287
+        },
+        {
+          "id": "writing-practice",
+          "kind": "pdf",
+          "title": "信件、邮件与填空写作练习",
+          "role": "练习",
+          "name": "Briefe u. E-Mails.pdf",
+          "file": "writing-practice.pdf",
+          "pages": 8,
+          "bytes": 5564699
+        },
+        {
+          "id": "writing-answers",
+          "kind": "pdf",
+          "title": "书信与邮件参考答案",
+          "role": "答案",
+          "name": "Briefe u. E-Mails Lösungen 1.pdf",
+          "file": "writing-answers.pdf",
+          "pages": 5,
+          "bytes": 206289
+        }
+      ]
+    },
+    {
+      "id": "a1test",
+      "lesson": 0,
+      "title": "A1 模拟考试 · 2026",
+      "subtitle": "用试卷第 3 页配合听力。做完阅读、语法与写作后再核对答案。",
+      "items": [
+        {
+          "id": "a1test-paper",
+          "kind": "pdf",
+          "title": "A1 综合模拟试卷",
+          "role": "试卷",
+          "name": "Modellsatz A1, 2026.pdf",
+          "file": "a1test-paper.pdf",
+          "pages": 8,
+          "bytes": 577197
+        },
+        {
+          "id": "a1test-listening",
+          "kind": "audio",
+          "title": "A1 模拟考试 · 听力",
+          "role": "听力",
+          "name": "Modell A1 Hoeren.mp3",
+          "file": "a1test-listening.mp3",
+          "companion": "a1test-paper",
+          "page": 3,
+          "duration": 540,
+          "bytes": 5751430
+        },
+        {
+          "id": "a1test-answers",
+          "kind": "pdf",
+          "title": "A1 模拟试卷参考答案",
+          "role": "答案",
+          "name": "Modellsatz A1 Lösungen, 2026.pdf",
+          "file": "a1test-answers.pdf",
+          "pages": 5,
+          "bytes": 294182
+        }
+      ]
+    },
+    {
+      "id": "oral",
+      "lesson": 0,
+      "title": "口语模拟考试 · 2026",
+      "subtitle": "抽取主题词卡，轮流用德语提问、回答，再对照示范。",
+      "items": [
+        {
+          "id": "oral-paper",
+          "kind": "pdf",
+          "title": "口语词卡与情景问答",
+          "role": "试卷",
+          "name": "MA Modelltest 2026.pdf",
+          "file": "oral-paper.pdf",
+          "pages": 5,
+          "bytes": 1497098
+        },
+        {
+          "id": "oral-answers",
+          "kind": "pdf",
+          "title": "口语模拟题参考答案",
+          "role": "答案",
+          "name": "MA Modelltest 2026 Lösungen.pdf",
+          "file": "oral-answers.pdf",
+          "pages": 4,
+          "bytes": 954578
+        }
+      ]
+    }
+  ]
+}
